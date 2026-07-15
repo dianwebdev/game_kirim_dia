@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -76,12 +77,10 @@
             letter-spacing: -5px;
 
             background:
-                linear-gradient(
-                    135deg,
+                linear-gradient(135deg,
                     #ffcc00,
                     #ff6b00,
-                    #ff2d55
-                );
+                    #ff2d55);
 
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -237,11 +236,9 @@
             color: white;
 
             background:
-                linear-gradient(
-                    135deg,
+                linear-gradient(135deg,
                     #ff6b00,
-                    #ff2d55
-                );
+                    #ff2d55);
 
             box-shadow:
                 0 15px 35px rgba(255, 45, 85, 0.3);
@@ -352,18 +349,79 @@
             opacity: 0;
         }
 
+        /*=========================
+  FINAL RESULT
+=========================*/
+
+        .final-result {
+            position: absolute;
+            inset: 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+
+            text-align: center;
+
+            opacity: 0;
+
+            transform: scale(.6);
+
+            z-index: 200;
+
+            pointer-events: none;
+        }
+
+        .final-result.show {
+            animation: finalPop .8s forwards;
+        }
+
+        .final-result h1 {
+            font-size: clamp(45px, 8vw, 110px);
+            font-weight: 900;
+            color: #fff;
+            text-shadow:
+                0 8px 25px rgba(0, 0, 0, .5);
+        }
+
+        .final-result p {
+            margin-top: 15px;
+
+            font-size: clamp(22px, 3vw, 40px);
+
+            font-weight: 700;
+        }
+
+        @keyframes finalPop {
+
+            0% {
+                opacity: 0;
+                transform: scale(.3) rotate(-8deg);
+            }
+
+            60% {
+                opacity: 1;
+                transform: scale(1.1) rotate(2deg);
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+        }
+
         /* =========================
            HELL SCENE
         ========================= */
 
         .hell {
             background:
-                radial-gradient(
-                    circle at bottom,
+                radial-gradient(circle at bottom,
                     #ff8c00,
                     #8b0000 40%,
-                    #160000 80%
-                );
+                    #160000 80%);
         }
 
         .hell::before {
@@ -403,33 +461,25 @@
             0% {
                 top: -30%;
                 transform:
-                    translate(-50%, -50%)
-                    rotate(0deg)
-                    scale(1.3);
+                    translate(-50%, -50%) rotate(0deg) scale(1.3);
             }
 
             40% {
                 top: 35%;
                 transform:
-                    translate(-50%, -50%)
-                    rotate(180deg)
-                    scale(1);
+                    translate(-50%, -50%) rotate(180deg) scale(1);
             }
 
             80% {
                 top: 75%;
                 transform:
-                    translate(-50%, -50%)
-                    rotate(600deg)
-                    scale(0.7);
+                    translate(-50%, -50%) rotate(600deg) scale(0.7);
             }
 
             100% {
                 top: 120%;
                 transform:
-                    translate(-50%, -50%)
-                    rotate(900deg)
-                    scale(0.2);
+                    translate(-50%, -50%) rotate(900deg) scale(0.2);
             }
         }
 
@@ -439,13 +489,11 @@
 
         .ocean {
             background:
-                linear-gradient(
-                    to bottom,
+                linear-gradient(to bottom,
                     #35cfff,
                     #006994 30%,
                     #00334e 60%,
-                    #000814
-                );
+                    #000814);
         }
 
         .bubble {
@@ -468,8 +516,7 @@
         @keyframes bubbleMove {
             from {
                 transform:
-                    translateY(0)
-                    scale(0.5);
+                    translateY(0) scale(0.5);
 
                 opacity: 0;
             }
@@ -480,8 +527,7 @@
 
             to {
                 transform:
-                    translateY(-120vh)
-                    scale(1.5);
+                    translateY(-120vh) scale(1.5);
 
                 opacity: 0;
             }
@@ -496,31 +542,25 @@
             0% {
                 top: -20%;
                 transform:
-                    translate(-50%, -50%)
-                    rotate(0deg);
+                    translate(-50%, -50%) rotate(0deg);
             }
 
             30% {
                 top: 30%;
                 transform:
-                    translate(-50%, -50%)
-                    rotate(20deg);
+                    translate(-50%, -50%) rotate(20deg);
             }
 
             60% {
                 top: 55%;
                 transform:
-                    translate(-50%, -50%)
-                    rotate(-20deg)
-                    scale(0.8);
+                    translate(-50%, -50%) rotate(-20deg) scale(0.8);
             }
 
             100% {
                 top: 110%;
                 transform:
-                    translate(-50%, -50%)
-                    rotate(40deg)
-                    scale(0.2);
+                    translate(-50%, -50%) rotate(40deg) scale(0.2);
 
                 filter:
                     brightness(0.3);
@@ -533,12 +573,10 @@
 
         .space {
             background:
-                radial-gradient(
-                    circle at center,
+                radial-gradient(circle at center,
                     #242b6b,
                     #080b26 50%,
-                    #010208
-                );
+                    #010208);
         }
 
         .star {
@@ -577,9 +615,7 @@
                 top: 120%;
 
                 transform:
-                    translate(-50%, -50%)
-                    rotate(0deg)
-                    scale(1.5);
+                    translate(-50%, -50%) rotate(0deg) scale(1.5);
             }
 
             35% {
@@ -587,9 +623,7 @@
                 top: 55%;
 
                 transform:
-                    translate(-50%, -50%)
-                    rotate(250deg)
-                    scale(1);
+                    translate(-50%, -50%) rotate(250deg) scale(1);
             }
 
             70% {
@@ -597,9 +631,7 @@
                 top: 25%;
 
                 transform:
-                    translate(-50%, -50%)
-                    rotate(700deg)
-                    scale(0.5);
+                    translate(-50%, -50%) rotate(700deg) scale(0.5);
             }
 
             100% {
@@ -607,9 +639,7 @@
                 top: -30%;
 
                 transform:
-                    translate(-50%, -50%)
-                    rotate(1300deg)
-                    scale(0.05);
+                    translate(-50%, -50%) rotate(1300deg) scale(0.05);
             }
         }
 
@@ -760,662 +790,682 @@
                 height: 150px;
             }
         }
-
     </style>
 </head>
 
 <body>
 
-<div class="game-container">
+    <div class="game-container">
 
-    <!-- =========================
+        <!-- =========================
          START SCREEN
     ========================== -->
 
-    <div class="start-screen" id="startScreen">
+        <div class="start-screen" id="startScreen">
 
-        <div class="start-card">
+            <div class="start-card">
 
-            <h1 class="game-title">
-                KIRIM DIA!
-            </h1>
+                <h1 class="game-title">
+                    KIRIM DIA!
+                </h1>
 
-            <p class="game-subtitle">
-                Lagi kesel sama teman? Kirim fotonya ke tempat absurd pilihanmu! 😂
-            </p>
+                <p class="game-subtitle">
+                    Lagi kesel sama teman? Kirim fotonya ke tempat absurd pilihanmu! 😂
+                </p>
 
-            <!-- UPLOAD -->
+                <!-- UPLOAD -->
 
-            <div class="upload-section">
+                <div class="upload-section">
 
-                <label
-                    class="upload-box"
-                    for="photoInput"
-                >
+                    <label class="upload-box" for="photoInput">
 
-                    <div
-                        class="upload-placeholder"
-                        id="uploadPlaceholder"
-                    >
-                        <span class="upload-icon">
-                            📸
+                        <div class="upload-placeholder" id="uploadPlaceholder">
+                            <span class="upload-icon">
+                                📸
+                            </span>
+
+                            Upload Foto
+                        </div>
+
+                        <img src="" id="photoPreview" alt="Preview">
+
+                    </label>
+
+                    <input type="file" id="photoInput" accept="image/*">
+
+                </div>
+
+                <!-- DESTINATION -->
+
+                <div class="destination-title">
+                    MAU DIKIRIM KE MANA?
+                </div>
+
+                <div class="destinations">
+
+                    <div class="destination" data-destination="hell">
+
+                        <span class="destination-icon">
+                            🔥
                         </span>
 
-                        Upload Foto
+                        <div>
+                            <div class="destination-name">
+                                NERAKA
+                            </div>
+
+                            <div class="destination-description">
+                                Panas, berisik, dan penuh api.
+                            </div>
+                        </div>
+
                     </div>
 
-                    <img
-                        src=""
-                        id="photoPreview"
-                        alt="Preview"
-                    >
 
-                </label>
+                    <div class="destination" data-destination="ocean">
 
-                <input
-                    type="file"
-                    id="photoInput"
-                    accept="image/*"
-                >
+                        <span class="destination-icon">
+                            🌊
+                        </span>
 
-            </div>
+                        <div>
+                            <div class="destination-name">
+                                LAUT DALAM
+                            </div>
 
-            <!-- DESTINATION -->
-
-            <div class="destination-title">
-                MAU DIKIRIM KE MANA?
-            </div>
-
-            <div class="destinations">
-
-                <div
-                    class="destination"
-                    data-destination="hell"
-                >
-
-                    <span class="destination-icon">
-                        🔥
-                    </span>
-
-                    <div>
-                        <div class="destination-name">
-                            NERAKA
+                            <div class="destination-description">
+                                Tenggelam sampai dasar samudra.
+                            </div>
                         </div>
 
-                        <div class="destination-description">
-                            Panas, berisik, dan penuh api.
-                        </div>
                     </div>
 
-                </div>
 
+                    <div class="destination" data-destination="space">
 
-                <div
-                    class="destination"
-                    data-destination="ocean"
-                >
+                        <span class="destination-icon">
+                            🚀
+                        </span>
 
-                    <span class="destination-icon">
-                        🌊
-                    </span>
+                        <div>
+                            <div class="destination-name">
+                                LUAR ANGKASA
+                            </div>
 
-                    <div>
-                        <div class="destination-name">
-                            LAUT DALAM
+                            <div class="destination-description">
+                                Terbang jauh meninggalkan bumi.
+                            </div>
                         </div>
 
-                        <div class="destination-description">
-                            Tenggelam sampai dasar samudra.
-                        </div>
                     </div>
 
                 </div>
 
-
-                <div
-                    class="destination"
-                    data-destination="space"
-                >
-
-                    <span class="destination-icon">
-                        🚀
-                    </span>
-
-                    <div>
-                        <div class="destination-name">
-                            LUAR ANGKASA
-                        </div>
-
-                        <div class="destination-description">
-                            Terbang jauh meninggalkan bumi.
-                        </div>
-                    </div>
-
-                </div>
+                <button class="send-button" id="sendButton">
+                    🚀 KIRIM SEKARANG!
+                </button>
 
             </div>
-
-            <button
-                class="send-button"
-                id="sendButton"
-            >
-                🚀 KIRIM SEKARANG!
-            </button>
 
         </div>
 
-    </div>
 
-
-    <!-- =========================
+        <!-- =========================
          ANIMATION SCREEN
     ========================== -->
 
-    <div
-        class="animation-screen"
-        id="animationScreen"
-    >
+        <div class="animation-screen" id="animationScreen">
 
-        <div
-            class="scene"
-            id="scene"
-        >
+            <div class="scene" id="scene">
 
-            <div
-                class="scene-title"
-                id="sceneTitle"
-            ></div>
+                <div class="scene-title" id="sceneTitle"></div>
 
-            <img
-                src=""
-                class="flying-photo"
-                id="flyingPhoto"
-            >
+                <img src="" class="flying-photo" id="flyingPhoto">
 
-            <div
-                class="scene-message"
-                id="sceneMessage"
-            ></div>
+                <div class="scene-message" id="sceneMessage"></div>
 
-            <button
-                class="restart-button"
-                id="restartButton"
-            >
-                🔄 KIRIM ORANG LAIN
-            </button>
+                <div class="final-result" id="finalResult"></div>
+
+                <button class="restart-button" id="restartButton">
+                    🔄 KIRIM ORANG LAIN
+                </button>
+
+            </div>
 
         </div>
+
+
+        <div class="flash" id="flash"></div>
 
     </div>
 
 
-    <div
-        class="flash"
-        id="flash"
-    ></div>
+    <script>
 
-</div>
+        /* =========================
+           VARIABLES
+        ========================= */
 
+        const photoInput =
+            document.getElementById("photoInput");
 
-<script>
+        const photoPreview =
+            document.getElementById("photoPreview");
 
-    /* =========================
-       VARIABLES
-    ========================= */
+        const uploadPlaceholder =
+            document.getElementById("uploadPlaceholder");
 
-    const photoInput =
-        document.getElementById("photoInput");
+        const destinations =
+            document.querySelectorAll(".destination");
 
-    const photoPreview =
-        document.getElementById("photoPreview");
+        const sendButton =
+            document.getElementById("sendButton");
 
-    const uploadPlaceholder =
-        document.getElementById("uploadPlaceholder");
+        const startScreen =
+            document.getElementById("startScreen");
 
-    const destinations =
-        document.querySelectorAll(".destination");
+        const animationScreen =
+            document.getElementById("animationScreen");
 
-    const sendButton =
-        document.getElementById("sendButton");
+        const scene =
+            document.getElementById("scene");
 
-    const startScreen =
-        document.getElementById("startScreen");
+        const sceneTitle =
+            document.getElementById("sceneTitle");
 
-    const animationScreen =
-        document.getElementById("animationScreen");
+        const sceneMessage =
+            document.getElementById("sceneMessage");
 
-    const scene =
-        document.getElementById("scene");
+        const finalResult =
+            document.getElementById("finalResult");
 
-    const sceneTitle =
-        document.getElementById("sceneTitle");
+        const flyingPhoto =
+            document.getElementById("flyingPhoto");
 
-    const sceneMessage =
-        document.getElementById("sceneMessage");
+        const restartButton =
+            document.getElementById("restartButton");
 
-    const flyingPhoto =
-        document.getElementById("flyingPhoto");
-
-    const restartButton =
-        document.getElementById("restartButton");
-
-    const flash =
-        document.getElementById("flash");
+        const flash =
+            document.getElementById("flash");
 
 
-    let selectedDestination = null;
+        let selectedDestination = null;
 
-    let uploadedPhoto = null;
+        let uploadedPhoto = null;
 
 
-    /* =========================
-       UPLOAD PHOTO
-    ========================= */
+        /* =========================
+           UPLOAD PHOTO
+        ========================= */
 
-    photoInput.addEventListener(
-        "change",
-        function(event) {
+        photoInput.addEventListener(
+            "change",
+            function (event) {
 
-            const file =
-                event.target.files[0];
+                const file =
+                    event.target.files[0];
 
-            if (!file) {
-                return;
+                if (!file) {
+                    return;
+                }
+
+                const reader =
+                    new FileReader();
+
+                reader.onload =
+                    function (e) {
+
+                        uploadedPhoto =
+                            e.target.result;
+
+                        photoPreview.src =
+                            uploadedPhoto;
+
+                        photoPreview.style.display =
+                            "block";
+
+                        uploadPlaceholder.style.display =
+                            "none";
+                    };
+
+                reader.readAsDataURL(file);
+
             }
-
-            const reader =
-                new FileReader();
-
-            reader.onload =
-                function(e) {
-
-                    uploadedPhoto =
-                        e.target.result;
-
-                    photoPreview.src =
-                        uploadedPhoto;
-
-                    photoPreview.style.display =
-                        "block";
-
-                    uploadPlaceholder.style.display =
-                        "none";
-                };
-
-            reader.readAsDataURL(file);
-
-        }
-    );
+        );
 
 
-    /* =========================
-       SELECT DESTINATION
-    ========================= */
+        /* =========================
+           SELECT DESTINATION
+        ========================= */
 
-    destinations.forEach(
-        destination => {
+        destinations.forEach(
+            destination => {
 
-            destination.addEventListener(
-                "click",
-                function() {
+                destination.addEventListener(
+                    "click",
+                    function () {
 
-                    destinations.forEach(
-                        item => {
-                            item.classList.remove("active");
-                        }
+                        destinations.forEach(
+                            item => {
+                                item.classList.remove("active");
+                            }
+                        );
+
+                        this.classList.add("active");
+
+                        selectedDestination =
+                            this.dataset.destination;
+
+                        playClickSound();
+
+                    }
+                );
+
+            }
+        );
+
+
+        /* =========================
+           SEND BUTTON
+        ========================= */
+
+        sendButton.addEventListener(
+            "click",
+            function () {
+
+                if (!uploadedPhoto) {
+
+                    alert(
+                        "Upload foto dulu dong! 😂"
                     );
 
-                    this.classList.add("active");
-
-                    selectedDestination =
-                        this.dataset.destination;
-
-                    playClickSound();
-
+                    return;
                 }
-            );
-
-        }
-    );
 
 
-    /* =========================
-       SEND BUTTON
-    ========================= */
+                if (!selectedDestination) {
 
-    sendButton.addEventListener(
-        "click",
-        function() {
+                    alert(
+                        "Pilih tujuan pengiriman dulu!"
+                    );
 
-            if (!uploadedPhoto) {
+                    return;
+                }
 
-                alert(
-                    "Upload foto dulu dong! 😂"
-                );
 
-                return;
+                startGame();
+
             }
-
-
-            if (!selectedDestination) {
-
-                alert(
-                    "Pilih tujuan pengiriman dulu!"
-                );
-
-                return;
-            }
-
-
-            startGame();
-
-        }
-    );
-
-
-    /* =========================
-       START GAME
-    ========================= */
-
-    function startGame() {
-
-        startScreen.style.display =
-            "none";
-
-        animationScreen.style.display =
-            "block";
-
-
-        flyingPhoto.src =
-            uploadedPhoto;
-
-
-        scene.className =
-            "scene";
-
-
-        restartButton.classList.remove(
-            "show"
         );
 
 
-        sceneMessage.style.opacity =
-            "0";
-
-
-        createFlash();
-
-
-        setTimeout(
-            function() {
-
-                scene.classList.add(
-                    "shake"
-                );
-
-            },
-            100
-        );
-
-
-        if (
-            selectedDestination === "hell"
-        ) {
-
-            startHellScene();
-
-        }
-
-
-        if (
-            selectedDestination === "ocean"
-        ) {
-
-            startOceanScene();
-
-        }
-
-
-        if (
-            selectedDestination === "space"
-        ) {
-
-            startSpaceScene();
-
-        }
-
-    }
-
-
-    /* =========================
-       HELL
-    ========================= */
-
-    function startHellScene() {
-
-        scene.classList.add("hell");
-
-        sceneTitle.innerHTML =
-            "🔥 DIKIRIM KE NERAKA! 🔥";
-
-        sceneMessage.innerHTML =
-            "SEMOGA BETAH SAMA PANASNYA! 😂";
-
-
-        playHellSound();
-
-
-        setTimeout(
-            function() {
-
-                showFinalMessage();
-
-            },
-            4000
-        );
-
-    }
-
-
-    /* =========================
-       OCEAN
-    ========================= */
-
-    function startOceanScene() {
-
-        scene.classList.add("ocean");
-
-        sceneTitle.innerHTML =
-            "🌊 TENGGELAMKAN! 🌊";
-
-        sceneMessage.innerHTML =
-            "SAMPAI JUMPA DI DASAR LAUT! 🐟";
-
-
-        createBubbles();
-
-        playOceanSound();
-
-
-        setTimeout(
-            function() {
-
-                showFinalMessage();
-
-            },
-            6000
-        );
-
-    }
-
-
-    /* =========================
-       SPACE
-    ========================= */
-
-    function startSpaceScene() {
-
-        scene.classList.add("space");
-
-        sceneTitle.innerHTML =
-            "🚀 LUNCURKAN! 🚀";
-
-        sceneMessage.innerHTML =
-            "SELAMAT TINGGAL BUMI! 👽";
-
-
-        createStars();
-
-        playSpaceSound();
-
-
-        setTimeout(
-            function() {
-
-                showFinalMessage();
-
-            },
-            6000
-        );
-
-    }
-
-
-    /* =========================
-       FINAL MESSAGE
-    ========================= */
-
-    function showFinalMessage() {
-
-        sceneMessage.style.transition =
-            "0.5s";
-
-        sceneMessage.style.opacity =
-            "1";
-
-
-        restartButton.classList.add(
-            "show"
-        );
-
-    }
-
-
-    /* =========================
-       BUBBLES
-    ========================= */
-
-    function createBubbles() {
-
-        for (
-            let i = 0;
-            i < 40;
-            i++
-        ) {
-
-            const bubble =
-                document.createElement("div");
-
-            bubble.classList.add(
-                "bubble"
-            );
-
-            bubble.style.left =
-                Math.random() * 100 + "%";
-
-            bubble.style.animationDelay =
-                Math.random() * 5 + "s";
-
-            bubble.style.animationDuration =
-                (
-                    3 +
-                    Math.random() * 5
-                )
-                +
-                "s";
-
-            scene.appendChild(
-                bubble
-            );
-
-        }
-
-    }
-
-
-    /* =========================
-       STARS
-    ========================= */
-
-    function createStars() {
-
-        for (
-            let i = 0;
-            i < 100;
-            i++
-        ) {
-
-            const star =
-                document.createElement("div");
-
-            star.classList.add(
-                "star"
-            );
-
-            star.style.left =
-                Math.random() * 100 + "%";
-
-            star.style.top =
-                Math.random() * 100 + "%";
-
-            star.style.animationDelay =
-                Math.random() * 2 + "s";
-
-            scene.appendChild(
-                star
-            );
-
-        }
-
-    }
-
-
-    /* =========================
-       FLASH
-    ========================= */
-
-    function createFlash() {
-
-        flash.classList.remove(
-            "active"
-        );
-
-        void flash.offsetWidth;
-
-        flash.classList.add(
-            "active"
-        );
-
-    }
-
-
-    /* =========================
-       RESTART
-    ========================= */
-
-    restartButton.addEventListener(
-        "click",
-        function() {
-
-            animationScreen.style.display =
-                "none";
+        /* =========================
+           START GAME
+        ========================= */
+
+        function startGame() {
 
             startScreen.style.display =
-                "flex";
+                "none";
+
+            animationScreen.style.display =
+                "block";
 
 
-            scene.innerHTML =
-                `
+            flyingPhoto.src =
+                uploadedPhoto;
+
+
+            scene.className =
+                "scene";
+
+
+            restartButton.classList.remove(
+                "show"
+            );
+
+
+            sceneMessage.style.opacity =
+                "0";
+
+
+            createFlash();
+
+
+            setTimeout(
+                function () {
+
+                    scene.classList.add(
+                        "shake"
+                    );
+
+                },
+                100
+            );
+
+
+            if (
+                selectedDestination === "hell"
+            ) {
+
+                startHellScene();
+
+            }
+
+
+            if (
+                selectedDestination === "ocean"
+            ) {
+
+                startOceanScene();
+
+            }
+
+
+            if (
+                selectedDestination === "space"
+            ) {
+
+                startSpaceScene();
+
+            }
+
+        }
+
+
+        /* =========================
+           HELL
+        ========================= */
+
+        function startHellScene() {
+
+            scene.classList.add("hell");
+
+            sceneTitle.innerHTML =
+                "🔥 DIKIRIM KE NERAKA! 🔥";
+
+            sceneMessage.innerHTML =
+                "SEMOGA BETAH SAMA PANASNYA! 😂";
+
+
+            playHellSound();
+
+
+            setTimeout(
+                function () {
+
+                    showFinalMessage();
+
+                },
+                4000
+            );
+
+        }
+
+
+        /* =========================
+           OCEAN
+        ========================= */
+
+        function startOceanScene() {
+
+            scene.classList.add("ocean");
+
+            sceneTitle.innerHTML =
+                "🌊 TENGGELAMKAN! 🌊";
+
+            sceneMessage.innerHTML =
+                "SAMPAI JUMPA DI DASAR LAUT! 🐟";
+
+
+            createBubbles();
+
+            playOceanSound();
+
+
+            setTimeout(
+                function () {
+
+                    showFinalMessage();
+
+                },
+                6000
+            );
+
+        }
+
+
+        /* =========================
+           SPACE
+        ========================= */
+
+        function startSpaceScene() {
+
+            scene.classList.add("space");
+
+            sceneTitle.innerHTML =
+                "🚀 LUNCURKAN! 🚀";
+
+            sceneMessage.innerHTML =
+                "SELAMAT TINGGAL BUMI! 👽";
+
+
+            createStars();
+
+            playSpaceSound();
+
+
+            setTimeout(
+                function () {
+
+                    showFinalMessage();
+
+                },
+                6000
+            );
+
+        }
+
+
+        /* =========================
+           FINAL MESSAGE
+        ========================= */
+
+        function showFinalMessage() {
+
+            sceneMessage.style.opacity = "1";
+
+            let title = "";
+            let subtitle = "";
+
+            switch (selectedDestination) {
+
+                case "hell":
+                    title = "🔥 BERHASIL!";
+                    subtitle = "DIKIRIM KE NERAKA 😂";
+                    break;
+
+                case "ocean":
+                    title = "🌊 BYURRR!!";
+                    subtitle = "TENGGELAM KE DASAR LAUT 🐟";
+                    break;
+
+                case "space":
+                    title = "🚀 MELUNCUR!";
+                    subtitle = "SELAMAT TINGGAL BUMI 👽";
+                    break;
+
+            }
+
+            finalResult.innerHTML = `
+        <h1>${title}</h1>
+        <p>${subtitle}</p>
+    `;
+
+            finalResult.classList.add("show");
+
+            playFinalSound();
+
+            restartButton.classList.add("show");
+
+        }
+
+        function playFinalSound() {
+
+            const audio = createAudioContext();
+
+            const osc = audio.createOscillator();
+
+            const gain = audio.createGain();
+
+            osc.type = "triangle";
+
+            osc.frequency.setValueAtTime(
+                500,
+                audio.currentTime
+            );
+
+            osc.frequency.linearRampToValueAtTime(
+                1000,
+                audio.currentTime + .2
+            );
+
+            osc.frequency.linearRampToValueAtTime(
+                700,
+                audio.currentTime + .4
+            );
+
+            osc.connect(gain);
+
+            gain.connect(audio.destination);
+
+            gain.gain.setValueAtTime(.25, audio.currentTime);
+
+            gain.gain.exponentialRampToValueAtTime(
+                .001,
+                audio.currentTime + .5
+            );
+
+            osc.start();
+
+            osc.stop(audio.currentTime + .5);
+
+        }
+        /* =========================
+           BUBBLES
+        ========================= */
+
+        function createBubbles() {
+
+            for (
+                let i = 0;
+                i < 40;
+                i++
+            ) {
+
+                const bubble =
+                    document.createElement("div");
+
+                bubble.classList.add(
+                    "bubble"
+                );
+
+                bubble.style.left =
+                    Math.random() * 100 + "%";
+
+                bubble.style.animationDelay =
+                    Math.random() * 5 + "s";
+
+                bubble.style.animationDuration =
+                    (
+                        3 +
+                        Math.random() * 5
+                    )
+                    +
+                    "s";
+
+                scene.appendChild(
+                    bubble
+                );
+
+            }
+
+        }
+
+
+        /* =========================
+           STARS
+        ========================= */
+
+        function createStars() {
+
+            for (
+                let i = 0;
+                i < 100;
+                i++
+            ) {
+
+                const star =
+                    document.createElement("div");
+
+                star.classList.add(
+                    "star"
+                );
+
+                star.style.left =
+                    Math.random() * 100 + "%";
+
+                star.style.top =
+                    Math.random() * 100 + "%";
+
+                star.style.animationDelay =
+                    Math.random() * 2 + "s";
+
+                scene.appendChild(
+                    star
+                );
+
+            }
+
+        }
+
+
+        /* =========================
+           FLASH
+        ========================= */
+
+        function createFlash() {
+
+            flash.classList.remove(
+                "active"
+            );
+
+            void flash.offsetWidth;
+
+            flash.classList.add(
+                "active"
+            );
+
+        }
+
+
+        /* =========================
+           RESTART
+        ========================= */
+
+        restartButton.addEventListener(
+            "click",
+            function () {
+
+                animationScreen.style.display =
+                    "none";
+
+                startScreen.style.display =
+                    "flex";
+
+
+                scene.innerHTML =
+                    `
 
                 <div
                     class="scene-title"
@@ -1443,256 +1493,257 @@
                 `;
 
 
-            location.reload();
+                location.reload();
+
+            }
+        );
+
+
+        /* =========================
+           AUDIO SYSTEM
+        ========================= */
+
+        function createAudioContext() {
+
+            return new (
+                window.AudioContext ||
+                window.webkitAudioContext
+            )();
 
         }
-    );
 
 
-    /* =========================
-       AUDIO SYSTEM
-    ========================= */
+        function playClickSound() {
 
-    function createAudioContext() {
+            const audioContext =
+                createAudioContext();
 
-        return new (
-            window.AudioContext ||
-            window.webkitAudioContext
-        )();
+            const oscillator =
+                audioContext.createOscillator();
 
-    }
+            const gain =
+                audioContext.createGain();
 
 
-    function playClickSound() {
+            oscillator.connect(gain);
 
-        const audioContext =
-            createAudioContext();
+            gain.connect(
+                audioContext.destination
+            );
 
-        const oscillator =
-            audioContext.createOscillator();
 
-        const gain =
-            audioContext.createGain();
+            oscillator.frequency.value =
+                500;
 
 
-        oscillator.connect(gain);
+            gain.gain.setValueAtTime(
+                0.15,
+                audioContext.currentTime
+            );
 
-        gain.connect(
-            audioContext.destination
-        );
 
+            gain.gain.exponentialRampToValueAtTime(
+                0.001,
+                audioContext.currentTime + 0.15
+            );
 
-        oscillator.frequency.value =
-            500;
 
+            oscillator.start();
 
-        gain.gain.setValueAtTime(
-            0.15,
-            audioContext.currentTime
-        );
+            oscillator.stop(
+                audioContext.currentTime + 0.15
+            );
 
+        }
 
-        gain.gain.exponentialRampToValueAtTime(
-            0.001,
-            audioContext.currentTime + 0.15
-        );
 
+        /* =========================
+           HELL SOUND
+        ========================= */
 
-        oscillator.start();
+        function playHellSound() {
 
-        oscillator.stop(
-            audioContext.currentTime + 0.15
-        );
+            const audioContext =
+                createAudioContext();
 
-    }
 
+            const oscillator =
+                audioContext.createOscillator();
 
-    /* =========================
-       HELL SOUND
-    ========================= */
 
-    function playHellSound() {
+            const gain =
+                audioContext.createGain();
 
-        const audioContext =
-            createAudioContext();
 
+            oscillator.type =
+                "sawtooth";
 
-        const oscillator =
-            audioContext.createOscillator();
 
+            oscillator.frequency.setValueAtTime(
+                300,
+                audioContext.currentTime
+            );
 
-        const gain =
-            audioContext.createGain();
 
+            oscillator.frequency.exponentialRampToValueAtTime(
+                50,
+                audioContext.currentTime + 4
+            );
 
-        oscillator.type =
-            "sawtooth";
 
+            oscillator.connect(gain);
 
-        oscillator.frequency.setValueAtTime(
-            300,
-            audioContext.currentTime
-        );
+            gain.connect(
+                audioContext.destination
+            );
 
 
-        oscillator.frequency.exponentialRampToValueAtTime(
-            50,
-            audioContext.currentTime + 4
-        );
+            gain.gain.setValueAtTime(
+                0.2,
+                audioContext.currentTime
+            );
 
 
-        oscillator.connect(gain);
+            gain.gain.exponentialRampToValueAtTime(
+                0.001,
+                audioContext.currentTime + 4
+            );
 
-        gain.connect(
-            audioContext.destination
-        );
 
+            oscillator.start();
 
-        gain.gain.setValueAtTime(
-            0.2,
-            audioContext.currentTime
-        );
+            oscillator.stop(
+                audioContext.currentTime + 4
+            );
 
+        }
 
-        gain.gain.exponentialRampToValueAtTime(
-            0.001,
-            audioContext.currentTime + 4
-        );
 
+        /* =========================
+           OCEAN SOUND
+        ========================= */
 
-        oscillator.start();
+        function playOceanSound() {
 
-        oscillator.stop(
-            audioContext.currentTime + 4
-        );
+            const audioContext =
+                createAudioContext();
 
-    }
 
+            const oscillator =
+                audioContext.createOscillator();
 
-    /* =========================
-       OCEAN SOUND
-    ========================= */
 
-    function playOceanSound() {
+            const gain =
+                audioContext.createGain();
 
-        const audioContext =
-            createAudioContext();
 
+            oscillator.type =
+                "sine";
 
-        const oscillator =
-            audioContext.createOscillator();
 
+            oscillator.frequency.setValueAtTime(
+                400,
+                audioContext.currentTime
+            );
 
-        const gain =
-            audioContext.createGain();
 
+            oscillator.frequency.exponentialRampToValueAtTime(
+                70,
+                audioContext.currentTime + 6
+            );
 
-        oscillator.type =
-            "sine";
 
+            oscillator.connect(gain);
 
-        oscillator.frequency.setValueAtTime(
-            400,
-            audioContext.currentTime
-        );
+            gain.connect(
+                audioContext.destination
+            );
 
 
-        oscillator.frequency.exponentialRampToValueAtTime(
-            70,
-            audioContext.currentTime + 6
-        );
+            gain.gain.setValueAtTime(
+                0.2,
+                audioContext.currentTime
+            );
 
 
-        oscillator.connect(gain);
+            gain.gain.exponentialRampToValueAtTime(
+                0.001,
+                audioContext.currentTime + 6
+            );
 
-        gain.connect(
-            audioContext.destination
-        );
 
+            oscillator.start();
 
-        gain.gain.setValueAtTime(
-            0.2,
-            audioContext.currentTime
-        );
+            oscillator.stop(
+                audioContext.currentTime + 6
+            );
 
+        }
 
-        gain.gain.exponentialRampToValueAtTime(
-            0.001,
-            audioContext.currentTime + 6
-        );
 
+        /* =========================
+           SPACE SOUND
+        ========================= */
 
-        oscillator.start();
+        function playSpaceSound() {
 
-        oscillator.stop(
-            audioContext.currentTime + 6
-        );
+            const audioContext =
+                createAudioContext();
 
-    }
 
+            const oscillator =
+                audioContext.createOscillator();
 
-    /* =========================
-       SPACE SOUND
-    ========================= */
 
-    function playSpaceSound() {
+            const gain =
+                audioContext.createGain();
 
-        const audioContext =
-            createAudioContext();
 
+            oscillator.type =
+                "sawtooth";
 
-        const oscillator =
-            audioContext.createOscillator();
 
+            oscillator.frequency.setValueAtTime(
+                80,
+                audioContext.currentTime
+            );
 
-        const gain =
-            audioContext.createGain();
 
+            oscillator.frequency.exponentialRampToValueAtTime(
+                1200,
+                audioContext.currentTime + 5
+            );
 
-        oscillator.type =
-            "sawtooth";
 
+            oscillator.connect(gain);
 
-        oscillator.frequency.setValueAtTime(
-            80,
-            audioContext.currentTime
-        );
+            gain.connect(
+                audioContext.destination
+            );
 
 
-        oscillator.frequency.exponentialRampToValueAtTime(
-            1200,
-            audioContext.currentTime + 5
-        );
+            gain.gain.setValueAtTime(
+                0.2,
+                audioContext.currentTime
+            );
 
 
-        oscillator.connect(gain);
+            gain.gain.exponentialRampToValueAtTime(
+                0.001,
+                audioContext.currentTime + 5
+            );
 
-        gain.connect(
-            audioContext.destination
-        );
 
+            oscillator.start();
 
-        gain.gain.setValueAtTime(
-            0.2,
-            audioContext.currentTime
-        );
+            oscillator.stop(
+                audioContext.currentTime + 5
+            );
 
+        }
 
-        gain.gain.exponentialRampToValueAtTime(
-            0.001,
-            audioContext.currentTime + 5
-        );
-
-
-        oscillator.start();
-
-        oscillator.stop(
-            audioContext.currentTime + 5
-        );
-
-    }
-
-</script>
+    </script>
 
 </body>
+
 </html>
